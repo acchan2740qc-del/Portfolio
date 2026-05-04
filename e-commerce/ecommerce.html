@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ShopNova</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+
+  <link rel="stylesheet" href="../e-commerce/ecommerce.css">
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+    <div class="logo">Shop<span>Nova</span></div>
+
+    <ul class="nav-links">
+      <li><button onclick="showSection('home')" class="active" id="nav-home">Home</button></li>
+      <li><button onclick="showSection('shop')" id="nav-shop">Shop</button></li>
+      <li>
+        <button onclick="showSection('cart')" id="nav-cart" style="position:relative;">
+          Cart
+          <span class="cart-badge" id="cart-badge">0</span>
+        </button>
+      </li>
+    </ul>
+  </nav>
+
+  <!-- HOME -->
+  <section id="home" class="section active">
+    <div class="hero">
+      <div class="hero-text">
+        <h1>Discover <em>Curated</em> Products You'll Love</h1>
+        <p>Handpicked collections. Exceptional quality. Delivered fast.</p>
+        <button class="btn-primary" onclick="showSection('shop')">Browse Collection</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- SHOP -->
+  <section id="shop" class="section">
+    <div class="section-header">
+      <h2>Our <span>Collection</span></h2>
+    </div>
+
+    <div class="product-grid" id="product-grid"></div>
+  </section>
+
+  <!-- CART -->
+  <section id="cart" class="section">
+    <div class="section-header">
+      <h2>Your <span>Cart</span></h2>
+    </div>
+
+    <div id="cart-items-list"></div>
+
+    <div class="cart-summary">
+      <h3>Order Summary</h3>
+
+      <div class="summary-total">
+        <span>Total</span>
+        <span class="total-price" id="cart-total">$0.00</span>
+      </div>
+
+      <button class="btn-checkout" id="checkout-btn" onclick="handleCheckout()">Checkout</button>
+    </div>
+  </section>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="../e-commerce/ecommerce.js"></script>
+</body>
+</html>

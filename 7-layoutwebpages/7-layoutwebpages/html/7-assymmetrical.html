@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Layout 7 — Asymmetrical Layout</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,700;1,400;1,700&family=Manrope:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/7-assymmetrical.css">
+</head>
+<body>
+
+<div class="layout-badge">Asymmetrical</div>
+
+<div class="modal-overlay" id="modal">
+  <div class="modal">
+    <div class="modal-left">
+      <button class="modal-close" id="closeModalBtn">✕</button>
+      <div>
+        <h3>Let's build something <em>remarkable.</em></h3>
+        <p>Tell us about your project and we'll get back to you within 24 hours with a tailored proposal.</p>
+      </div>
+      <div class="m-stat">
+        <div class="s-num">48</div>
+        <div class="s-label">projects delivered this year</div>
+      </div>
+    </div>
+    <div class="modal-right">
+      <h4>Start a Project</h4>
+      <div class="form-group">
+        <label>Full Name</label>
+        <input type="text" placeholder="Your name">
+      </div>
+      <div class="form-group">
+        <label>Email Address</label>
+        <input type="email" placeholder="you@company.com">
+      </div>
+      <div class="form-group">
+        <label>Service Needed</label>
+        <select>
+          <option>Brand Identity</option>
+          <option>Web Design</option>
+          <option>Motion & Animation</option>
+          <option>Strategy & Consulting</option>
+          <option>Full Package</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Budget Range</label>
+        <select>
+          <option>₱50,000 – ₱150,000</option>
+          <option>₱150,000 – ₱500,000</option>
+          <option>₱500,000+</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Tell Us About Your Project</label>
+        <textarea placeholder="What are you trying to achieve?"></textarea>
+      </div>
+      <button class="btn-submit">Send Inquiry →</button>
+    </div>
+  </div>
+</div>
+
+<nav>
+  <div class="logo" id="logoHome">A<em>sym</em></div>
+  <ul id="navLinks">
+    <li><a href="#" data-page="work">Work</a></li>
+    <li><a href="#" data-page="about">About</a></li>
+    <li><a href="#" data-page="journal">Journal</a></li>
+    <li><a href="#" data-page="services">Services</a></li>
+  </ul>
+  <button class="nav-cta" id="openModalBtn">Start a Project</button>
+</nav>
+
+<div class="page active" id="page-home">
+  <section class="hero">
+    <div class="hero-left">
+      <div class="tag">Layout 7 — Asymmetrical</div>
+      <h1>Thought-provoking. <em>Intentionally</em> unbalanced.</h1>
+      <p>Asymmetrical layouts break the grid on purpose. A striking image on one side, a small but powerful CTA on the other — designed to intrigue, to stop the scroll, to make users lean in.</p>
+      <div class="hero-btns">
+        <button class="btn-main" data-target="work">See the Work</button>
+        <button class="btn-outline" data-target="about">Learn More →</button>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div>
+        <div class="side-label">The Concept</div>
+        <div class="pull-quote">"You might have a thought-provoking, bright, colorful image on one side and a small CTA on the other inviting users to learn more."</div>
+      </div>
+      <div class="side-stats">
+        <div class="stat"><div class="s-num">60</div><div class="s-label">% left column dominance</div></div>
+        <div class="stat"><div class="s-num">40</div><div class="s-label">% right accent zone</div></div>
+        <div class="stat"><div class="s-num">∞</div><div class="s-label">Works for any kind of business website</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="asym-section flip">
+    <div class="asym-block dark-bg visual-block">Aa</div>
+    <div class="asym-block cream-bg">
+      <div class="label">When to Use It</div>
+      <h2>Works for Any Business That Wants Flair</h2>
+      <p>Asymmetrical layouts add visual tension and energy to pages that would otherwise feel generic. By deliberately breaking balance, you create a sense of movement that keeps visitors engaged.</p>
+      <div class="tips">
+        <div class="tip-item"><div class="bullet">◆</div><span>Place the most important content in the larger block — it gets the most attention.</span></div>
+        <div class="tip-item"><div class="bullet">◆</div><span>Use the smaller block for a single, focused call-to-action or supporting statement.</span></div>
+        <div class="tip-item"><div class="bullet">◆</div><span>High-contrast imagery in one panel with minimal text creates balance through contrast, not symmetry.</span></div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<div class="page" id="page-work">
+  <section class="asym-section flip" style="min-height: 40vh;">
+    <div class="asym-block dark-bg" style="display:flex;flex-direction:column;justify-content:flex-end;">
+      <div class="label" style="color:rgba(255,255,255,.4);">Our Portfolio</div>
+      <h2>Work that <em style="color:var(--accent);font-style:italic;">speaks</em> for itself.</h2>
+    </div>
+    <div class="asym-block cream-bg" style="display:flex;flex-direction:column;justify-content:center;">
+      <p style="font-size:1rem;line-height:1.9;color:var(--muted);">A selection of projects spanning brand identity, digital experiences, and motion design.</p>
+    </div>
+  </section>
+  <div class="work-grid">
+    <div class="work-card"><div class="wc-num">01</div><div class="wc-title">Verda Coffee Co.</div></div>
+    <div class="work-card"><div class="wc-num">02</div><div class="wc-title">Aurel Architecture</div></div>
+    <div class="work-card"><div class="wc-num">03</div><div class="wc-title">Luma Studios</div></div>
+  </div>
+</div>
+
+<div class="page" id="page-about">
+    <section class="about-intro">
+      <div class="about-bio">
+        <div class="tag">About the Studio</div>
+        <h2>We design with <em>purpose</em> and craft.</h2>
+        <p>Founded in 2018, Asym Studio is an independent creative agency specializing in brand identity and digital experiences.</p>
+      </div>
+      <div class="about-sidebar">
+        <div class="about-stat"><div class="a-num">2018</div><div class="a-label">Year founded</div></div>
+        <div class="about-stat"><div class="a-num">120+</div><div class="a-label">Projects delivered</div></div>
+      </div>
+    </section>
+</div>
+
+<footer>
+  @ 2026 acchanstudentfatima<em>Asym</em> ReylexvsLoyd.
+</footer>
+
+<script src="../javascript/7-assymmetrical.js"></script>
+</body>
+</html>

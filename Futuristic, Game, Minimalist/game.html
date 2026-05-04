@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SIX SEVEN — Void Runner</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;500;700&family=Share+Tech+Mono&family=Exo+2:ital,wght@0,200;0,300;1,200&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="../Futuristic, Game, Minimalist/game.css">
+</head>
+<body>
+
+<div class="game-header">
+    <div class="game-logo">SIX SEVEN</div>
+    <div class="game-tag">// VOID RUNNER — PROTOCOL 7</div>
+    <div class="game-tag" id="fps-counter">60 FPS</div>
+</div>
+
+<div class="wrapper">
+    <div class="hud">
+        <div class="hud-block">
+            <div class="hud-label">Score</div>
+            <div class="hud-value" id="score-display">0000</div>
+        </div>
+        <div class="hud-block">
+            <div class="hud-label">Hi-Score</div>
+            <div class="hud-value hi" id="hi-display">0000</div>
+        </div>
+        <div class="hud-block">
+            <div class="hud-label">Lives</div>
+            <div class="hud-value lives" id="lives-display">♦ ♦ ♦</div>
+        </div>
+        <div class="hud-block">
+            <div class="hud-label">Level</div>
+            <div class="hud-value" id="level-display" style="color:var(--gold)">01</div>
+        </div>
+    </div>
+
+    <div class="canvas-wrap" id="canvas-wrap">
+        <canvas id="gameCanvas" width="540" height="400"></canvas>
+
+        <div class="overlay" id="startScreen">
+            <div class="overlay-title">VOID<span>RUNNER</span></div>
+            <div class="overlay-sub">Navigate the data stream. Collect nodes. Survive.</div>
+            <div class="controls-hint">
+                <div class="key-hint"><div class="key">← →</div><div class="key-desc">Move</div></div>
+                <div class="key-hint"><div class="key">SPACE</div><div class="key-desc">Boost</div></div>
+                <div class="key-hint"><div class="key">P</div><div class="key-desc">Pause</div></div>
+            </div>
+            <button class="btn-start" id="startBtn">INITIALIZE</button>
+        </div>
+
+        <div class="overlay hidden" id="gameOverScreen">
+            <div class="overlay-title">SIGNAL<span>LOST</span></div>
+            <div class="overlay-score-big" id="final-score">0000</div>
+            <div class="overlay-score-label">Final Score</div>
+            <div class="overlay-sub" id="new-hi-text" style="color:var(--gold);display:none">▲ NEW HI-SCORE ▲</div>
+            <button class="btn-start" id="restartBtn">REBOOT</button>
+        </div>
+
+        <div class="overlay hidden" id="pauseScreen">
+            <div class="overlay-title">SYS<span>PAUSED</span></div>
+            <div class="overlay-sub">Press P to resume</div>
+        </div>
+    </div>
+
+    <div class="bottom-bar">
+        <div class="bar-text" id="status-text">STATUS: AWAITING INPUT</div>
+        <div class="bar-level" id="wave-text">WAVE 01</div>
+    </div>
+</div>
+
+<script src="../Futuristic, Game, Minimalist/game.js"></script>
+</body>
+</html>

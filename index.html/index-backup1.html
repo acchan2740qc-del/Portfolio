@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Solo Leveling Fan Site | AJ</title>
+
+<style>
+
+/* ================= GLOBAL ================= */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: white;
+}
+
+/* ================= NAVIGATION ================= */
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: rgba(0,0,0,0.85);
+    backdrop-filter: blur(10px);
+    z-index: 1000;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+}
+
+/* ================= LOGO ================= */
+.logo {
+    font-weight: bold;
+    display: flex;
+    align-items: baseline;
+    gap: 5px; /* space between Solo and Leveling */
+    font-size: 32px;
+    color: #b84dff; 
+}
+
+.logo .solo {
+    font-family: 'Cursive', sans-serif; 
+    font-size: 36px;
+    text-shadow: 0 0 15px #a200ff;
+}
+
+.logo .leveling {
+    font-family: Arial, sans-serif;
+    font-size: 32px;
+    color: #b84dff; 
+}
+
+/* Navigation links */
+.nav-links {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+.nav-links a:hover {
+    color: #b84dff;
+}
+
+/* ================= SLIDES ================= */
+section {
+    padding: 120px 60px;
+    background: #0a0014;
+}
+
+/* ================= FIRST SLIDE ================= */
+#intro {
+    height: 100vh;
+    background: url('../images/wallhaven-x62ggo_3840x2160.png') no-repeat center center;
+    background-size: cover;
+}
+
+/* ================= SECOND SLIDE (WELCOME) ================= */
+#welcome {
+    position: relative;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px;
+    overflow: hidden;
+    background: transparent;
+}
+
+.bg-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+
+#welcome::after {
+    display: none;
+}
+
+.welcome-center h1 {
+    font-size: 60px;
+    color: #b84dff;
+    text-shadow: 0 0 20px #a200ff;
+    margin-bottom: 20px;
+    position: relative;
+    z-index: 1;
+}
+
+.welcome-center p {
+    max-width: 700px;
+    font-size: 18px;
+    color: #ccc;
+    position: relative;
+    z-index: 1;
+}
+
+/* ================= HERO SLIDE STYLES ================= */
+.container {
+    display: flex;
+    height: 100%;
+    background-size: cover;
+    transition: background-image 0.7s ease-in-out;
+}
+
+.info-panel {
+    flex: 1;
+    padding: 60px;
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    background: rgba(0,0,0,0.6);
+}
+
+.info-panel img {
+    width: 320px;
+    height: 480px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 0 0 60px #a200ff;
+}
+
+.text-content {
+    max-width: 500px;
+    transition: opacity .4s ease;
+}
+
+.name {
+    font-size: 40px;
+    font-weight: bold;
+    color: #b84dff;
+    text-shadow: 0 0 20px #a200ff;
+    margin-bottom: 20px;
+}
+
+.description {
+    line-height: 1.6;
+    font-size: 16px;
+    color: #ddd;
+    white-space: pre-line;
+}
+
+/* HERO LIST */
+.hero-list {
+    width: 280px;
+    background: rgba(0,0,0,0.7);
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    align-items: center;
+    overflow-y: auto;
+}
+
+.hero {
+    width: 150px;
+    height: 200px;
+    border-radius: 15px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: .4s;
+}
+
+.hero img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: grayscale(100%);
+    transition: .4s;
+}
+
+.hero:hover img {
+    filter: grayscale(0%);
+    transform: scale(1.1);
+}
+
+.hero.active {
+    box-shadow: 0 0 25px #a200ff;
+}
+
+/* ================= OTHER SECTIONS ================= */
+section h2 {
+    font-size: 35px;
+    color: #b84dff;
+    margin-bottom: 20px;
+}
+
+section p {
+    max-width: 600px;
+    line-height: 1.6;
+    color: #ccc;
+}
+
+/* ================= CONTACT ================= */
+#contact ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+#contact a {
+    text-decoration: none;
+    color: #b84dff;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#contact a:hover {
+    text-shadow: 0 0 10px #a200ff;
+    color: #ff99ff;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 30px;
+    background: black;
+    color: #666;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="nav">
+    <div class="logo">
+        <span class="solo">𝒮𝑜𝓁𝑜</span>
+        <span class="leveling">Leveling</span>
+    </div>
+    <div class="nav-links">
+        <a href="#intro">Home</a>
+        <a href="#welcome">Welcome</a>
+        <a href="#heroes">Heroes</a>
+        <a href="#heroes2">More Heroes</a>
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </div>
+</div>
+</header>
+
+<!-- FIRST SLIDE -->
+<section id="intro"></section>
+
+<!-- SECOND SLIDE -->
+<section id="welcome">
+    <video autoplay muted loop playsinline class="bg-video">
+        <source src="../images/12695052_1920_1080_30fps.mp4" type="video/mp4">
+    </video>
+
+    <div class="welcome-center">
+        <h1>Welcome to the Solo Leveling Fan Site</h1>
+        <p>Click on any hero below to change the background and view their information.</p>
+    </div>
+</section>
+
+<!-- THIRD SLIDE -->
+<section id="heroes">
+<div class="container" style="background-image: url('../images/sungjinwoo1.png')">
+    <div class="info-panel">
+        <img id="mainImage" src="../images/sungjinwoo1.png">
+        <div class="text-content" id="textContent">
+            <div class="name" id="mainName">𝒮𝓊𝓃𝑔 𝐽𝒾𝓃-𝒲𝑜𝑜</div>
+            <div class="description" id="mainDesc">
+Dossiers
+
+A special hunter who can level up.
+Formerly known as the weakest hunter,
+he now commands shadow soldiers.
+            </div>
+        </div>
+    </div>
+
+    <div class="hero-list">
+        <div class="hero active" onclick="selectHero('jinwoo', this)">
+            <img src="../images/sungjinwoo1.png">
+        </div>
+        <div class="hero" onclick="selectHero('cha', this)">
+            <img src="../images/cha.png">
+        </div>
+        <div class="hero" onclick="selectHero('architect', this)">
+            <img src="../images/absolute.png">
+        </div>
+        <div class="hero" onclick="selectHero('igris', this)">
+            <img src="../images/igris.png">
+        </div>
+    </div>
+</div>
+</section>
+
+<!-- FOURTH SLIDE (ONLY SUNG JIN-AH & LEE JOO-HEE) -->
+<section id="heroes2">
+<div class="container" style="background-image: url('../images/5slides.png')">
+    <div class="info-panel">
+        <img id="mainImage2" src="../images/5slides.png">
+        <div class="text-content" id="textContent2">
+            <div class="name" id="mainName2">𝒮𝓊𝓃𝑔 𝐽𝒾𝓃-𝐴𝒽</div>
+            <div class="description" id="mainDesc2">
+Dossiers
+
+Sung Jin-ah is the daughter of a hunter family,
+appearing alongside her mother and the MC.
+Known for her strong magical abilities
+and determination in battles.
+            </div>
+        </div>
+    </div>
+
+    <div class="hero-list">
+        <div class="hero active" onclick="selectHero2('sungjinah', this)">
+            <img src="../images/5slides.png">
+        </div>
+        <div class="hero" onclick="selectHero2('leejoohee', this)">
+            <img src="../images/4slides.png">
+        </div>
+    </div>
+</div>
+<section id="projects">
+    <h2>Projects</h2>
+    <p>Click below to view my school projects.</p>
+
+    <div style="margin-top:40px; display:flex; gap:30px; flex-wrap:wrap;">
+
+        <a href="/Lab-1(Resume)/Resume-MV.html/OLFUMV-olfu.html" 
+           style="padding:15px 30px; background:#1a001f; color:#b84dff; border:2px solid #a200ff; border-radius:10px; font-weight:bold; text-decoration:none; transition:0.3s;">
+            Lab-1 (Resume)
+        </a>
+
+        <a href="/Lab-2(table of content)/Tableofcontent.html/tableofcontent.html" 
+           style="padding:15px 30px; background:#1a001f; color:#b84dff; border:2px solid #a200ff; border-radius:10px; font-weight:bold; text-decoration:none; transition:0.3s;">
+            Lab-2 (Table of Content Elements)
+        </a>
+
+        <a href="/Lab-3(Chinese New Year)/Chinesenewyear.html/Chinesenw.html" 
+           style="padding:15px 30px; background:#1a001f; color:#b84dff; border:2px solid #a200ff; border-radius:10px; font-weight:bold; text-decoration:none; transition:0.3s;">
+            Lab-3 (Chinese New Year)
+        </a>
+
+    </div>
+</section>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>Hi, I'm AJ. I enjoy creating dark aesthetic websites inspired by Solo Leveling vibes.</p>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <p>Email: acchan2740qc@student.fatima.edu.ph</p>
+    <p>Discord: AJ061</p>
+    <p>Follow me on social media:</p>
+    <ul>
+        <li><a href="https://www.instagram.com/yourprofile" target="_blank">Instagram</a></li>
+        <li><a href="https://twitter.com/yourprofile" target="_blank">Twitter</a></li>
+        <li><a href="https://www.facebook.com/yourprofile" target="_blank">Facebook</a></li>
+    </ul>
+</section>
+
+<footer>© 2026 AJ | Solo Leveling</footer>
+
+<script>
+const heroes = {
+    jinwoo: {
+        name: "𝒮𝓊𝓃𝑔 𝐽𝒾𝓃-𝒲𝑜𝑜",
+        img: "../images/sungjinwoo1.png",
+        bg: "../images/sungjinwoo1.png",
+        desc: `Dossiers
+
+A special hunter who can level up.
+Formerly known as the weakest hunter,
+he now commands shadow soldiers.`
+    },
+    cha: {
+        name: "𝒞𝒽𝒶 𝐻𝒶𝑒-𝐼𝓃",
+        img: "../images/chahaen.png",
+        bg: "../images/chahaen.png",
+        desc: `Dossiers
+
+An S-Rank Hunter known for speed
+and sword mastery.`
+    },
+    architect: {
+        name: "𝒜𝓇𝒸𝒽𝒾𝓉𝑒𝒸𝓉",
+        img: "../images/absolute.png",
+        bg: "../images/absolute.png",
+        desc: `Dossiers
+
+Gave Sung Jin-Woo his System powers.`
+    },
+    igris: {
+        name: "𝐼𝑔𝓇𝒾𝓈",
+        img: "../images/igris.png",
+        bg: "../images/igris.png",
+        desc: `Dossiers
+
+Jin-Woo's first Shadow Soldier.`
+    },
+    sungjinah: {
+        name: "𝒮𝓊𝓃𝑔 𝐽𝒾𝓃-𝐴𝒽",
+        img: "../images/5slides.png",
+        bg: "../images/5slides.png",
+        desc: `Dossiers
+
+Sung Jin-ah is the daughter of a hunter family,
+appearing alongside her mother and the MC.
+Known for her strong magical abilities
+and determination in battles.`
+    },
+    leejoohee: {
+        name: "𝐿𝑒𝑒 𝐽𝑜𝑜-𝐻𝑒𝑒",
+        img: "../images/4slides.png",
+        bg: "../images/4slides.png",
+        desc: `Dossiers
+
+An intelligent and strategic S-rank hunter.
+She supports allies with her quick thinking
+and precise combat skills.`
+    }
+};
+
+function selectHero(key, element) {
+    const textContent = document.getElementById("textContent");
+    textContent.style.opacity = 0;
+
+    setTimeout(() => {
+        document.getElementById("mainImage").src = heroes[key].img;
+        document.getElementById("mainName").innerText = heroes[key].name;
+        document.getElementById("mainDesc").innerText = heroes[key].desc;
+        document.querySelector("#heroes .container").style.backgroundImage =
+            `url('${heroes[key].bg}')`;
+        textContent.style.opacity = 1;
+    }, 200);
+
+    document.querySelectorAll("#heroes .hero").forEach(hero => hero.classList.remove("active"));
+    element.classList.add("active");
+}
+
+function selectHero2(key, element) {
+    const textContent = document.getElementById("textContent2");
+    textContent.style.opacity = 0;
+
+    setTimeout(() => {
+        document.getElementById("mainImage2").src = heroes[key].img;
+        document.getElementById("mainName2").innerText = heroes[key].name;
+        document.getElementById("mainDesc2").innerText = heroes[key].desc;
+        document.querySelector("#heroes2 .container").style.backgroundImage =
+            `url('${heroes[key].bg}')`;
+        textContent.style.opacity = 1;
+    }, 200);
+
+    document.querySelectorAll("#heroes2 .hero").forEach(hero => hero.classList.remove("active"));
+    element.classList.add("active");
+}
+</script>
+
+</body>
+</html>

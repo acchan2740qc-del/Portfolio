@@ -1,0 +1,46 @@
+:root {
+    --bg: #f7f7f5;
+    --ink: #1a1a1a;
+    --border: #d8d5cf;
+    --accent: #2563eb;
+    --muted: #6b7280;
+    --card: #ffffff;
+    --highlight: #eff6ff;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { background: var(--bg); color: var(--ink); font-family: 'Space Grotesk', sans-serif; }
+
+/* NAV */
+nav { background: var(--ink); display: flex; justify-content: space-between; align-items: center; padding: 1rem 2rem; position: sticky; top: 0; z-index: 50; }
+.logo { font-family: 'Lora', serif; color: #fff; font-size: 1.4rem; }
+.nav-right { display: flex; gap: 1.5rem; align-items: center; }
+.nav-right a { color: rgba(255,255,255,.65); text-decoration: none; font-size: .82rem; }
+.nav-right .nav-btn { background: var(--accent); color: #fff; padding: .45rem 1.1rem; border: none; cursor: pointer; }
+
+/* F-SHAPED CONTAINER */
+.f-wrap { max-width: 1100px; margin: 0 auto; padding: 2rem; }
+
+/* ROW 1: Grid for the top horizontal bar */
+.f-row1 { display: grid; grid-template-columns: 2fr 1fr; gap: 1.5rem; margin-bottom: 1.5rem; }
+.f-hero { background: var(--accent); color: #fff; padding: 2.5rem; position: relative; overflow: hidden; }
+.f-hero h1 { font-family: 'Lora', serif; font-size: 2.2rem; margin-bottom: 1rem; }
+
+.f-side-top { background: var(--card); border: 1px solid var(--border); padding: 1.8rem; display: flex; flex-direction: column; gap: .8rem; }
+.mini-stat { background: var(--highlight); padding: .7rem 1rem; border-left: 3px solid var(--accent); }
+.mini-stat .num { font-size: 1.5rem; font-weight: 700; color: var(--accent); }
+
+/* ROW 2: Middle horizontal bar */
+.f-row2 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-bottom: 1.5rem; }
+.f-card { background: var(--card); border: 1px solid var(--border); padding: 1.5rem; }
+
+/* ROW 3: The vertical stem */
+.f-row3 { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+.f-article { background: var(--card); border: 1px solid var(--border); padding: 1.5rem; }
+
+.f-pattern-note { background: var(--ink); color: rgba(255,255,255,.9); padding: 2rem; margin: 1.5rem 0; display: flex; align-items: center; gap: 2rem; }
+.f-letter { font-family: 'Lora', serif; font-size: 5rem; color: var(--accent); }
+
+footer { background: var(--ink); color: rgba(255,255,255,.4); text-align: center; padding: 1.8rem; }
+.layout-badge { position: fixed; bottom: 1.5rem; right: 1.5rem; background: var(--accent); color: #fff; padding: .4rem .9rem; z-index: 999; text-transform: uppercase; font-size: .7rem; }

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layout 3 – Split Screen</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,600;1,300&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/3-splitscreenlayout.css">
+</head>
+<body>
+
+<header>
+    <div class="header-left"><span class="brand brand-left">HIM</span></div>
+    <div class="header-right"><span class="brand brand-right">HER</span></div>
+</header>
+
+<nav id="mainNav">
+    <div class="nav-half nav-left">
+        <a href="#men-section">New In</a>
+        <a href="#men-section">Essentials</a>
+        <a href="#men-section">Sale</a>
+    </div>
+    <div class="nav-half nav-right">
+        <a href="#women-section">New In</a>
+        <a href="#women-section">Dresses</a>
+        <a href="#women-section">Sale</a>
+    </div>
+</nav>
+
+<main>
+    <section class="panel-left" id="men-section">
+        <img class="hero-img" src="https://picsum.photos/seed/men01/800/600" alt="Men's Collection">
+        <div class="panel-left-content">
+            <div class="panel-tag left-tag">Spring / Summer 2026</div>
+            <h2>Quiet<br><em>Confidence</em></h2>
+            <p>Refined tailoring for the modern man. Effortless pieces built on premium materials.</p>
+            <a href="#" class="btn btn-left">Shop Men →</a>
+            <div class="stats-row">
+                <div>
+                    <div class="stat-val">240+</div>
+                    <div class="stat-lbl">New Pieces</div>
+                </div>
+                <div>
+                    <div class="stat-val">Free</div>
+                    <div class="stat-lbl">Returns</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="panel-right" id="women-section">
+        <img class="hero-img" src="https://picsum.photos/seed/wom01/800/600" alt="Women's Collection">
+        <div class="panel-right-content">
+            <div class="panel-tag right-tag">Spring / Summer 2026</div>
+            <h2>Effortless<br><em>Grace</em></h2>
+            <p>Thoughtful femininity meets contemporary design. Curated for women with purpose.</p>
+            <a href="#" class="btn btn-right">Shop Women →</a>
+            <div class="stats-row stats-row-r">
+                <div style="display:flex;gap:2rem;margin-top:2.5rem;">
+                    <div>
+                        <div class="stat-val-r">310+</div>
+                        <div class="stat-lbl-r">New Pieces</div>
+                    </div>
+                    <div>
+                        <div class="stat-val-r">Free</div>
+                        <div class="stat-lbl-r">Returns</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <div class="foot-left">© 2026 aachanstudentfatima.edu.ph</div>
+    <div class="foot-right">SIX SEVEN · Privacy Policy</div>
+</footer>
+
+<script src="../javascript/3-splitscreenlayout.js"></script>
+</body>
+</html>

@@ -1,0 +1,720 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AL Jasper Chan — Web Design Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="../porfolio.html/Portfolio.css" />
+</head>
+<body>
+
+  <!-- =============================================
+       STICKY TOP NAVIGATION
+       href values match section id attributes below
+  ============================================= -->
+  <nav class="top-nav">
+    <div class="top-nav__inner">
+      <div class="top-nav__brand">A.C<span>.</span></div>
+      <ul class="top-nav__links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#expertise">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#typography">Typography</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+
+  <!-- =============================================
+       SECTION 1: HERO
+  ============================================= -->
+  <section class="hero" id="hero">
+    <div class="hero__inner">
+
+      <div class="hero__photo-wrap">
+        <img
+          class="hero__photo"
+          src="../porfolio.html/images/aj.png"
+          alt="Profile photo of Jasper Chan"
+        />
+      </div>
+
+      <div class="hero__text">
+        <p class="hero__greeting">Portfolio — 2025</p>
+        <h1 class="hero__name">Al Jasper<br><em>Chan</em></h1>
+        <p class="hero__title">Beginner Web Designer</p>
+
+        <p class="hero__intro">
+          Hi! I'm Al Jasper — a beginner web designer learning to build clean,
+          structured pages from the ground up. My focus is on understanding
+          layout design, typography, spacing, and visual hierarchy using
+          only <strong>HTML and CSS</strong>. Every project on this page was
+          built without any frameworks.
+        </p>
+
+        <div class="hero__tags">
+          <span class="tag tag--accent">HTML</span>
+          <span class="tag tag--accent">CSS</span>
+          <span class="tag">Layout Design</span>
+          <span class="tag">Typography</span>
+          <span class="tag">Spacing &amp; Hierarchy</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- =============================================
+       SECTION 2: ABOUT
+  ============================================= -->
+  <section class="about" id="about">
+    <div class="section-wrapper">
+      <div class="about__inner">
+
+        <div class="about__heading-col">
+          <span class="section-label">About Me</span>
+          <h2 class="section-heading">Learning to Build with Purpose</h2>
+        </div>
+
+        <div class="about__body">
+          <p>
+            I started learning web design because I was fascinated by how
+            pages are <strong>structured</strong> — how a well-spaced layout
+            can feel calm and professional, or how the wrong font choice can
+            make text hard to read. I began with the fundamentals: HTML
+            structure and CSS styling, with no shortcuts.
+          </p>
+
+          <blockquote class="about__pullquote">
+            "Before a page can look good, it has to be built right."
+          </blockquote>
+
+          <p>
+            My learning focuses on <strong>layout structure</strong> —
+            understanding how single columns, split screens, and grid systems
+            organise content — and on <strong>typography</strong>, which means
+            choosing appropriate fonts, setting readable line heights, and
+            creating clear visual hierarchy with headings and body text.
+          </p>
+
+          <p>
+            I am at the beginner-to-intermediate stage, building real projects
+            to practice each concept. This portfolio is one of them.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =============================================
+       SECTION 3: EXPERTISE
+  ============================================= -->
+  <section class="expertise" id="expertise">
+    <div class="section-wrapper">
+      <span class="section-label">Skills</span>
+      <h2 class="section-heading">My Expertise Level</h2>
+
+      <div class="expertise__grid">
+
+        <div class="skill-card">
+          <div class="skill-card__name">HTML</div>
+          <div class="skill-card__level">Beginner → Intermediate</div>
+          <div class="skill-bar"><div class="skill-bar__fill" style="width: 55%;"></div></div>
+          <p class="skill-card__note">
+            Comfortable with semantic HTML structure, headings, sections,
+            links, images, and forms. Still learning advanced semantics
+            and accessibility practices.
+          </p>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-card__name">CSS</div>
+          <div class="skill-card__level">Beginner → Intermediate</div>
+          <div class="skill-bar"><div class="skill-bar__fill" style="width: 52%;"></div></div>
+          <p class="skill-card__note">
+            Can write CSS from scratch including Flexbox, positioning,
+            the box model, and CSS variables. Learning to write cleaner,
+            more organised stylesheets.
+          </p>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-card__name">Layout Design</div>
+          <div class="skill-card__level">Beginner → Intermediate</div>
+          <div class="skill-bar"><div class="skill-bar__fill" style="width: 50%;"></div></div>
+          <p class="skill-card__note">
+            Studied and built 7 layout structures: single column, split
+            screen, F-shaped, Z-shaped, fixed sidebar, full-screen hero,
+            and asymmetrical layouts.
+          </p>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-card__name">Typography</div>
+          <div class="skill-card__level">Beginner</div>
+          <div class="skill-bar"><div class="skill-bar__fill" style="width: 32%;"></div></div>
+          <p class="skill-card__note">
+            Learning type hierarchy, font pairing, line-height, letter
+            spacing, and how to use Google Fonts. Starting to understand
+            the difference between display and body fonts.
+          </p>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-card__name">Responsive Design</div>
+          <div class="skill-card__level">Beginner</div>
+          <div class="skill-bar"><div class="skill-bar__fill" style="width: 28%;"></div></div>
+          <p class="skill-card__note">
+            Familiar with the concept of mobile-first design and media
+            queries. Currently practising how to make layouts adapt
+            properly to different screen sizes.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =============================================
+       SECTION 4: PROJECTS (14 total)
+       Cards use <a> tags for full clickability.
+       Project 1 = Featured (full-width, flex row).
+       Projects 2–14 = 2-column grid.
+  ============================================= -->
+  <section class="projects" id="projects">
+    <div class="section-wrapper">
+
+      <span class="section-label">Projects</span>
+      <h2 class="section-heading">Layout Design Projects</h2>
+      <p class="projects__intro">
+        These fourteen projects were each built as standalone HTML files to
+        study a specific layout structure. Each one focuses on how content
+        is organised on the page, how spacing creates breathing room, and
+        how typography establishes a clear visual hierarchy.
+      </p>
+
+      <div class="projects__grid">
+
+        <a class="project-card" href="../7-layoutwebpages/7-layoutwebpages/html/singlecolumnlayout.html">
+  <div class="project-card__image">
+    <img src="../porfolio.html/images/singlelayout.png" alt="Single Column Layout preview" />
+  </div>
+  <div class="project-card__body">
+    <p class="project-card__number">Project No. 01 — Featured</p>
+    <h3 class="project-card__title">Single Column Layout</h3>
+    <p class="project-card__desc">
+      The simplest and most readable layout structure. All content —
+      headings, paragraphs, images — is stacked in one centred
+      vertical column. The focus was on controlling line length with
+      <code>max-width</code>, setting comfortable paragraph spacing,
+      and using a serif font to improve reading flow.
+    </p>
+    <div class="project-card__footer">
+      <span class="project-tag">max-width</span>
+      <span class="project-tag">Typography</span>
+      <span class="project-tag">Reading Flow</span>
+    </div>
+  </div>
+</a>
+
+        <!-- ——— PROJECT 2 ——— -->
+        <a class="project-card" href="../7-layoutwebpages/7-layoutwebpages/html/02-photofullsceenlayout.html">
+          <div class="project-card__image">
+            <img src="../porfolio.html/images/2ndlayout.png" alt="Featured Photo Layout preview" />
+          </div>
+          <div class="project-card__body">
+            <p class="project-card__number">Project No. 02</p>
+            <h3 class="project-card__title">Featured Photo Layout</h3>
+            <p class="project-card__desc">
+              A full-screen hero image using <code>height: 100vh</code> and
+              <code>object-fit: cover</code>. Text is overlaid using absolute
+              positioning. The layout study focused on how typography must
+              adapt when placed over photography — using size, weight, and
+              letter-spacing to stay readable.
+            </p>
+            <div class="project-card__footer">
+              <span class="project-tag">100vh</span>
+              <span class="project-tag">Overlay Text</span>
+              <span class="project-tag">Contrast</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- ——— PROJECT 3 ——— -->
+        <a class="project-card" href="../7-layoutwebpages/7-layoutwebpages/html/3-splitscreenlayout.html">
+          <div class="project-card__image">
+            <img src="../porfolio.html/images/3rdlayout.png" alt="Split Screen Layout preview" />
+          </div>
+          <div class="project-card__body">
+            <p class="project-card__number">Project No. 03</p>
+            <h3 class="project-card__title">Split Screen Layout</h3>
+            <p class="project-card__desc">
+              Divides the viewport into two equal vertical panels using
+              Flexbox. One side holds text content; the other holds a
+              full-height image. The project explored contrast between
+              typography-heavy and image-heavy halves and how alignment
+              within each panel creates visual stability.
+            </p>
+            <div class="project-card__footer">
+              <span class="project-tag">Flexbox</span>
+              <span class="project-tag">50/50 Split</span>
+              <span class="project-tag">Contrast</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- ——— PROJECT 4 ——— -->
+        <a class="project-card" href="../7-layoutwebpages/7-layoutwebpages/html/f-shapedlayout.html">
+          <div class="project-card__image">
+            <img src="../porfolio.html/images/4thlayout.png" alt="F-Shaped Layout preview" />
+          </div>
+          <div class="project-card__body">
+            <p class="project-card__number">Project No. 04</p>
+            <h3 class="project-card__title">F-Shaped Layout</h3>
+            <p class="project-card__desc">
+              Designed around eye-tracking research showing that users scan
+              pages in an "F" shape — two horizontal reads at the top, then
+              a vertical scan down the left. The layout places a full-width
+              header, a wide banner, and a left sidebar with main content
+              on the right to match this natural reading path.
+            </p>
+            <div class="project-card__footer">
+              <span class="project-tag">Eye Tracking</span>
+              <span class="project-tag">Sidebar</span>
+              <span class="project-tag">Hierarchy</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- ——— PROJECT 5 ——— -->
+        <a class="project-card" href="../7-layoutwebpages/7-layoutwebpages/html/5Z-Shapedlayout.html">
+          <div class="project-card__image">
+            <img src="../porfolio.html/images/5thlayout.png" alt="Z-Shaped Layout preview" />
+          </div>
+          <div class="project-card__body">
+            <p class="project-card__number">Project No. 05</p>
+            <h3 class="project-card__title">Z-Shaped Layout</h3>
+            <p class="project-card__desc">
+              Built for landing pages where content is sparse and visual.
+              Key elements are placed at the four "anchor points" of the
+              Z path: top-left logo, top-right CTA, diagonal band, and
+              bottom-right action button. The study focused on directing
+              attention without heavy text.
+            </p>
+            <div class="project-card__footer">
+              <span class="project-tag">Landing Page</span>
+              <span class="project-tag">Z Pattern</span>
+              <span class="project-tag">CTA Placement</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- ——— PROJECT 6 ——— -->
+        <a class="project-card" href="../7-layoutwebpages/7-layoutwebpages/html/6-Fixedsidebar.html">
+          <div class="project-card__image">
+            <img src="../porfolio.html/images/6thlayout.png" alt="Fixed Sidebar Layout preview" />
+          </div>
+          <div class="project-card__body">
+            <p class="project-card__number">Project No. 06</p>
+            <h3 class="project-card__title">Fixed Sidebar / Navigation</h3>
+            <p class="project-card__desc">
+              A dashboard-style layout using <code>position: fixed</code>
+              for both the top navigation bar and the left sidebar. Only
+              the main content area scrolls. The project focused on
+              understanding how fixed elements interact with the document
+              flow and how spacing offsets (<code>margin-left</code>,
+              <code>margin-top</code>) compensate for them.
+            </p>
+            <div class="project-card__footer">
+              <span class="project-tag">position: fixed</span>
+              <span class="project-tag">Dashboard</span>
+              <span class="project-tag">Scroll Behaviour</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- ——— PROJECT 7 ——— -->
+        <a class="project-card" href="../7-layoutwebpages/7-layoutwebpages/html/7-assymmetrical.html">
+          <div class="project-card__image">
+            <img src="../porfolio.html/images/7thlayout.png" alt="Asymmetrical Layout preview" />
+          </div>
+          <div class="project-card__body">
+            <p class="project-card__number">Project No. 07</p>
+            <h3 class="project-card__title">Asymmetrical Layout</h3>
+            <p class="project-card__desc">
+              Deliberately unequal column widths (60/40 hero, unequal
+              4-column grid) to create visual tension and energy. Overlapping
+              elements using negative margins break section boundaries. The
+              project studied how intentional imbalance creates a stronger
+              focal point than perfectly symmetrical designs.
+            </p>
+            <div class="project-card__footer">
+              <span class="project-tag">CSS Grid</span>
+              <span class="project-tag">Overlap</span>
+              <span class="project-tag">Visual Tension</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- ——— PROJECT 8: Artist Layout ——— -->
+        <a class="project-card" href="../Artist.html/Artist.html">
+          <div class="project-card__image">
+            <img src="../Artist.html/images/hugalbum.jpg" alt="Artist Layout preview" />
+          </div>
+          <div class="project-card__body">
+            <p class="project-card__number">Project No. 08</p>
+            <h3 class="project-card__title">Artist Layout</h3>
+            <p class="project-card__desc">
+              A portfolio-style layout built around large, expressive imagery.
+              The study focused on letting visuals lead and typography
+              support — using minimal text, generous whitespace, and careful
+              caption placement so images breathe without becoming isolated.
+              Creative imagery is the hierarchy.
+            </p>
+            <div class="project-card__footer">
+              <span class="project-tag">Image-Led</span>
+              <span class="project-tag">Gallery Grid</span>
+              <span class="project-tag">Whitespace</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- ——— PROJECT 9: Futuristic Layout ——— -->
+        <a class="project-card" href="../Futuristic, Game, Minimalist/futuristic.html">
+          <div class="project-card__image">
+            <img src="../porfolio.html/images/futuristic.png" alt="Futuristic Layout preview" />
+          </div>
+          <div class="project-card__body">
+            <p class="project-card__number">Project No. 09</p>
+            <h3 class="project-card__title">Futuristic Layout</h3>
+            <p class="project-card__desc">
+              A dark-mode layout exploring neon accent colours against deep
+              backgrounds. The study covered how high-contrast palettes
+              affect readability, how glowing border effects are achieved
+              with <code>box-shadow</code>, and how monospace fonts contribute
+              to a tech-forward aesthetic without sacrificing legibility.
+            </p>
+            <div class="project-card__footer">
+              <span class="project-tag">Dark Mode</span>
+              <span class="project-tag">Neon Accents</span>
+              <span class="project-tag">box-shadow</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- ——— PROJECT 10: Game Layout ——— -->
+        <a class="project-card" href="../Futuristic, Game, Minimalist/game.html">
+          <div class="project-card__image">
+            <img src="../porfolio.html/images/games.png" alt="Game Layout preview" />
+          </div>
+          <div class="project-card__body">
+            <p class="project-card__number">Project No. 10</p>
+            <h3 class="project-card__title">Game Layout</h3>
+            <p class="project-card__desc">
+              A bold, interactive-feeling UI layout inspired by game HUDs and
+              dashboards. The study focused on using strong colour blocking,
+              chunky button states styled with <code>:hover</code> and
+              <code>:active</code> pseudo-classes, and a dense information
+              layout where every element competes for attention by design.
+            </p>
+            <div class="project-card__footer">
+              <span class="project-tag">Bold UI</span>
+              <span class="project-tag">:hover States</span>
+              <span class="project-tag">HUD-Style</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- ——— PROJECT 11: Minimalist Layout ——— -->
+        <a class="project-card" href="../Futuristic, Game, Minimalist/minimalist.html">
+          <div class="project-card__image">
+            <img src="../porfolio.html/images/minimalist.jpg" alt="Minimalist Layout preview" />
+          </div>
+          <div class="project-card__body">
+            <p class="project-card__number">Project No. 11</p>
+            <h3 class="project-card__title">Minimalist Layout</h3>
+            <p class="project-card__desc">
+              Less is more. This layout strips everything back to its
+              essentials — a single typeface, two weights, one accent colour,
+              and generous whitespace doing the heavy lifting. The study
+              explored how restraint in design signals confidence and how
+              spacing alone can create visual rhythm without decorative elements.
+            </p>
+            <div class="project-card__footer">
+              <span class="project-tag">Whitespace</span>
+              <span class="project-tag">Single Typeface</span>
+              <span class="project-tag">Restraint</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- ——— PROJECT 12: Lab 1 — Resume ——— -->
+        <a class="project-card" href="../Lab-1(Resume)/MissionVission.html">
+          <div class="project-card__image">
+            <img src="../porfolio.html/images/resumee.png" alt="Lab 1 Resume preview" />
+          </div>
+          <div class="project-card__body">
+            <p class="project-card__number">Project No. 12 — Lab 1</p>
+            <h3 class="project-card__title">Lab 1 — Digital Résumé</h3>
+            <p class="project-card__desc">
+              A structured digital résumé built entirely in HTML and CSS.
+              The layout uses a two-column structure: a narrow left sidebar
+              for contact details and skills, and a wider right column for
+              experience and education. The study focused on consistent
+              spacing, typographic hierarchy for section headings, and
+              print-ready proportions.
+            </p>
+            <div class="project-card__footer">
+              <span class="project-tag">Two-Column</span>
+              <span class="project-tag">Document Structure</span>
+              <span class="project-tag">Hierarchy</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- ——— PROJECT 13: Lab 2 — Table of Contents ——— -->
+        <a class="project-card" href="../Lab-2(table of content)/tablecontent.html">
+          <div class="project-card__image">
+            <img src="../porfolio.html/images/tableofelements.png" alt="Lab 2 Table of Contents preview" />
+          </div>
+          <div class="project-card__body">
+            <p class="project-card__number">Project No. 13 — Lab 2</p>
+            <h3 class="project-card__title">Lab 2 — Table of Contents</h3>
+            <p class="project-card__desc">
+              A structured page navigation system using anchor links and a
+              sticky side table of contents. The study explored how in-page
+              linking with <code>id</code> attributes and <code>scroll-behavior:
+              smooth</code> creates a document-like reading experience. Focus
+              on indentation, numbering, and leader lines for readability.
+            </p>
+            <div class="project-card__footer">
+              <span class="project-tag">Anchor Links</span>
+              <span class="project-tag">Sticky TOC</span>
+              <span class="project-tag">scroll-behavior</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- ——— PROJECT 14: Lab 3 — Chinese New Year ——— -->
+        <a class="project-card" href="../Lab-3(Chinese New Year)/Chinesenewyear.html/Chinesenewyear.html">
+          <div class="project-card__image">
+            <img src="../Lab-3(Chinese New Year)/images/chi1.jpg" alt="Lab 3 Chinese New Year preview" />
+          </div>
+          <div class="project-card__body">
+            <p class="project-card__number">Project No. 14 — Lab 3</p>
+            <h3 class="project-card__title">Lab 3 — Chinese New Year</h3>
+            <p class="project-card__desc">
+              A themed holiday layout using a traditional red-and-gold colour
+              palette to explore how cultural context shapes design decisions.
+              The study covered decorative border patterns using CSS, festive
+              typographic treatments with large display text, and how colour
+              alone can immediately establish mood and cultural identity.
+            </p>
+            <div class="project-card__footer">
+              <span class="project-tag">Themed Design</span>
+              <span class="project-tag">Cultural Identity</span>
+              <span class="project-tag">CSS Patterns</span>
+            </div>
+          </div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =============================================
+       SECTION 5: TYPOGRAPHY FOCUS
+  ============================================= -->
+  <section class="typography-section" id="typography">
+    <div class="section-wrapper">
+      <div class="typography-section__inner">
+
+        <div class="typography-section__left">
+          <span class="section-label">Typography Focus</span>
+          <h2 class="section-heading">Fonts, Hierarchy &amp; Readability</h2>
+
+          <p>
+            Typography is more than choosing a font. It is about creating a
+            clear visual hierarchy so readers always know what to read first,
+            second, and third. For me, typography is one of the most
+            important skills in web design — a page with perfect layout can
+            still fail if the text is hard to read.
+          </p>
+
+          <ul class="typo-principles">
+            <li>
+              <div>
+                <strong>Font Pairing</strong>
+                Pair a distinctive display serif (for headings) with a clean
+                sans-serif (for body text). This contrast creates character
+                without confusion.
+              </div>
+            </li>
+            <li>
+              <div>
+                <strong>Hierarchy</strong>
+                Use font size, weight, and spacing to show which text is a
+                heading, which is a subheading, and which is body copy.
+              </div>
+            </li>
+            <li>
+              <div>
+                <strong>Line Height</strong>
+                Body text reads best at a line-height of 1.6–1.85. Too tight
+                feels cramped; too loose loses cohesion.
+              </div>
+            </li>
+            <li>
+              <div>
+                <strong>Line Length</strong>
+                Limit body text to 60–75 characters per line using
+                <code>max-width</code>. Longer lines are harder to track.
+              </div>
+            </li>
+            <li>
+              <div>
+                <strong>Spacing</strong>
+                Whitespace around and between text elements is as important
+                as the text itself. Generous spacing signals clarity.
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="typo-specimen">
+          <p class="typo-specimen__label">Type Specimen</p>
+
+          <div class="typo-specimen__display">
+            The Quick<br>Brown Fox
+          </div>
+
+          <p class="typo-specimen__body">
+            Playfair Display (Display) paired with DM Sans (Body). This
+            editorial pairing balances personality with readability. The
+            serif display font adds character; the geometric sans-serif
+            keeps body text neutral and legible.
+          </p>
+
+          <div class="typo-scale">
+            <div class="typo-scale__row">
+              <span class="typo-scale__size">48px</span>
+              <span class="typo-specimen__display" style="font-size:1.9rem; margin-bottom:0;">H1 Heading</span>
+            </div>
+            <div class="typo-scale__row">
+              <span class="typo-scale__size">30px</span>
+              <span class="typo-specimen__display" style="font-size:1.25rem; margin-bottom:0;">H2 Heading</span>
+            </div>
+            <div class="typo-scale__row">
+              <span class="typo-scale__size">20px</span>
+              <span class="typo-specimen__display" style="font-size:0.9rem; margin-bottom:0; font-style:italic;">H3 Sub-heading</span>
+            </div>
+            <div class="typo-scale__row">
+              <span class="typo-scale__size">16px</span>
+              <span class="typo-specimen__body" style="font-size:0.78rem; margin-bottom:0; border:none; padding-top:0;">Body paragraph text — readable and calm.</span>
+            </div>
+            <div class="typo-scale__row">
+              <span class="typo-scale__size">12px</span>
+              <span style="font-size:0.62rem; color:rgba(248,245,240,0.45); letter-spacing:2px; text-transform:uppercase;">CAPTION / LABEL TEXT</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =============================================
+       SECTION 6: CONTACT
+  ============================================= -->
+  <section class="contact" id="contact">
+    <div class="section-wrapper">
+      <div class="contact__inner">
+
+        <div class="contact__left">
+          <span class="section-label">Contact</span>
+          <h2 class="section-heading">Let's Connect</h2>
+
+          <p>
+            I'm a student actively learning web design. If you have
+            feedback on my work, want to collaborate on a beginner project,
+            or just want to say hello — feel free to reach out.
+          </p>
+
+          <div class="contact__info">
+
+            <div class="contact__item">
+              <div class="contact__item-icon">✉</div>
+              <div>
+                <div class="contact__item-label">Email</div>
+                <div class="contact__item-value">
+                  <a href="mailto:chanaljasper@gmail.com">chanaljasper@gmail.com</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact__item">
+              <div class="contact__item-icon">🌐</div>
+              <div>
+                <div class="contact__item-label">Portfolio</div>
+                <div class="contact__item-value">chanaljasper.design (placeholder)</div>
+              </div>
+            </div>
+
+            <div class="contact__item">
+              <div class="contact__item-icon">📍</div>
+              <div>
+                <div class="contact__item-label">Location</div>
+                <div class="contact__item-value">Manila, Philippines</div>
+              </div>
+            </div>
+
+            <div class="contact__item">
+              <div class="contact__item-icon">🎓</div>
+              <div>
+                <div class="contact__item-label">Status</div>
+                <div class="contact__item-value">Student — Currently Learning Web Development</div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="contact__right">
+          <div class="contact__right-big">Hello.</div>
+          <p class="contact__right-text">
+            Good design starts with learning the basics.<br>
+            Typography. Layout. Spacing. Hierarchy.<br><br>
+            Built with only HTML &amp; CSS —<br>
+            no frameworks, no shortcuts.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =============================================
+       FOOTER
+  ============================================= -->
+  <footer>
+    <div class="section-wrapper">
+      <p>&copy; 2025 Jasper Chan &mdash; Web Design Portfolio</p>
+      <p class="footer-fonts">Typefaces: Playfair Display &amp; DM Sans via Google Fonts</p>
+    </div>
+  </footer>
+
+</body>
+</html>

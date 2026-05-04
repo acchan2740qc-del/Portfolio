@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Weeknd — XO</title>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../Artist.html/artist.css">
+</head>
+<body>
+
+<div class="shell">
+
+  <aside class="side">
+    <div class="side-xo">XO</div>
+    <nav class="side-nav">
+
+      <button class="nav-btn on" onclick="go('home')" id="n-home">
+        <svg viewBox="0 0 24 24"><path d="M3 12L12 3l9 9"/><path d="M9 21V12h6v9"/></svg>
+        <span>Home</span>
+      </button>
+
+      <button class="nav-btn" onclick="go('music')" id="n-music">
+        <svg viewBox="0 0 24 24"><circle cx="8" cy="18" r="3"/><circle cx="18" cy="14" r="3"/><path d="M11 18V7l10-4v7"/></svg>
+        <span>Music</span>
+      </button>
+
+      <button class="nav-btn" onclick="go('videos')" id="n-videos">
+        <svg viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+        <span>Videos</span>
+      </button>
+
+      <button class="nav-btn" onclick="go('about')" id="n-about">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+        <span>About</span>
+      </button>
+
+    </nav>
+    <div class="side-foot">Fan<br>Page<br>2026</div>
+  </aside>
+
+  <div class="main">
+
+    <div class="panel on" id="home">
+      <div class="home-text">
+        <div class="home-era">Unofficial Fan Tribute · Since 2010</div>
+        <h1 class="home-artist">
+          The
+          <em>Weeknd</em>
+        </h1>
+        <div class="home-rule"></div>
+        <p class="home-desc">
+          From the shadows of Toronto to the top of the world. A voice that redefined R&B, and a darkness that became the light.
+        </p>
+        <button class="btn-explore" onclick="go('music')">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+          Explore Music
+        </button>
+      </div>
+      <div class="home-visual">
+        <div class="home-visual-bg"></div>
+        <img class="home-photo" src="../Artist.html/images/album1.jpg" alt="The Weeknd">
+        <div class="home-tag-pill">XO · XO</div>
+        <div class="home-big-text">XO</div>
+      </div>
+    </div>
+
+    <div class="panel" id="music">
+      <div class="music-head">
+        <div class="music-head-left">
+          <div class="panel-label">Discography</div>
+          <h2 class="panel-title">The Music</h2>
+        </div>
+        <div class="music-count">08</div>
+      </div>
+
+      <div class="albums-track">
+
+        <div class="a-card">
+          <img class="a-cover" src="../Artist.html/images/houseofballons.jpg" alt="House of Balloons">
+          <div class="a-info">
+            <div class="a-year">2011 · The Weeknd</div>
+            <div class="a-name">House of Balloons</div>
+            <div class="play-row">
+              <button class="play-btn" onclick="togglePlay(this)">
+                <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg> Play
+              </button>
+            </div>
+          </div>
+          <div class="embed-slot">
+            <iframe
+              src="https://open.spotify.com/embed/track/50iiDJGpAPdr2VTrz999XA?utm_source=generator"
+              width="100%"
+              height="152"
+              frameborder="0"
+              allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+              loading="lazy"
+              style="border-radius:12px">
+            </iframe>
+          </div>
+        </div>
+
+        <div class="a-card">
+          <img class="a-cover" src="../Artist.html/images/video3.jfif" alt="The Weeknd">
+          <div class="a-info">
+            <div class="a-year">2022 · The Weeknd</div>
+            <div class="a-name">Is There Someone Else?</div>
+            <div class="play-row">
+              <button class="play-btn" onclick="togglePlay(this)">
+                <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg> Play
+              </button>
+            </div>
+          </div>
+          <div class="embed-slot">
+            <iframe src="https://open.spotify.com/embed/album/6DEjYFkNZh67HP7R9PSZvv?autoplay=0" height="80" allow="encrypted-media"></iframe>
+          </div>
+        </div>
+
+        <div class="a-card">
+          <img class="a-cover" src="../Artist.html/images/trilogy.jpg" alt="Trilogy">
+          <div class="a-info">
+            <div class="a-year">2020 · Studio Album</div>
+            <div class="a-name">Trilogy</div>
+            <div class="play-row">
+              <button class="play-btn" onclick="togglePlay(this)">
+                <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg> Play
+              </button>
+            </div>
+          </div>
+          <div class="embed-slot">
+            <iframe
+              src="https://open.spotify.com/embed/album/5EbpxRwbbpCJUepbqVTZ1U?utm_source=generator"
+              width="100%"
+              height="152"
+              frameborder="0"
+              allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+              loading="lazy"
+              style="border-radius:12px">
+            </iframe>
+          </div>
+        </div>
+
+        <div class="a-card">
+          <img class="a-cover" src="../Artist.html/images/starboy.jpg" alt="Starboy">
+          <div class="a-info">
+            <div class="a-year">2016 · The Weeknd</div>
+            <div class="a-name">Starboy</div>
+            <div class="play-row">
+              <button class="play-btn" onclick="togglePlay(this)">
+                <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg> Play
+              </button>
+            </div>
+          </div>
+          <div class="embed-slot">
+            <iframe src="https://open.spotify.com/embed/album/2ODvWsOgouMbaA5xf0RkJe?autoplay=0" height="80" allow="encrypted-media"></iframe>
+          </div>
+        </div>
+
+        <div class="a-card">
+          <img class="a-cover" src="../Artist.html/images/Blinding-lights.jfif" alt="Blinding Lights">
+          <div class="a-info">
+            <div class="a-year">2020 · XO</div>
+            <div class="a-name">Blinding Lights</div>
+            <div class="play-row">
+              <button class="play-btn" onclick="togglePlay(this)">
+                <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg> Play
+              </button>
+            </div>
+          </div>
+          <div class="embed-slot">
+            <iframe src="https://open.spotify.com/embed/album/3nkxPBMONfvEq47WF12fvM?autoplay=0" height="80" allow="encrypted-media"></iframe>
+          </div>
+        </div>
+
+        <div class="a-card">
+          <img class="a-cover" src="../Artist.html/images/hugalbum.jpg" alt="After Hours">
+          <div class="a-info">
+            <div class="a-year">2020 · Studio Album</div>
+            <div class="a-name">After Hours</div>
+            <div class="play-row">
+              <button class="play-btn" onclick="togglePlay(this)">
+                <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg> Play
+              </button>
+            </div>
+          </div>
+          <div class="embed-slot">
+            <iframe src="https://open.spotify.com/embed/album/3pLdWdkj83EYfDN6H2N8MR?autoplay=0" height="80" allow="encrypted-media"></iframe>
+          </div>
+        </div>
+
+        <div class="a-card">
+          <img class="a-cover" src="../Artist.html/images/dawnfm.jpg" alt="Dawn FM">
+          <div class="a-info">
+            <div class="a-year">2022 · Studio Album</div>
+            <div class="a-name">Dawn FM</div>
+            <div class="play-row">
+              <button class="play-btn" onclick="togglePlay(this)">
+                <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg> Play
+              </button>
+            </div>
+          </div>
+          <div class="embed-slot">
+            <iframe src="https://open.spotify.com/embed/album/5ElBDGmCzUoifAZXjLs3BX?autoplay=0" height="80" allow="encrypted-media"></iframe>
+          </div>
+        </div>
+
+        <div class="a-card">
+          <img class="a-cover" src="../Artist.html/images/2theweeknd.jfif" alt="Hurry Up Tomorrow">
+          <div class="a-info">
+            <div class="a-year">2025 · Studio Album</div>
+            <div class="a-name">Hurry Up Tomorrow</div>
+            <div class="play-row">
+              <button class="play-btn" onclick="togglePlay(this)">
+                <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg> Play
+              </button>
+            </div>
+          </div>
+          <div class="embed-slot">
+            <iframe src="https://open.spotify.com/embed/album/3KNCkJkIrLKCHvgNrqiiFp?autoplay=0" height="80" allow="encrypted-media"></iframe>
+          </div>
+        </div>
+
+      </div>
+      <div class="music-footer-pad"></div>
+    </div>
+
+    <div class="panel" id="videos" style="position:relative;">
+
+      <div style="display:flex;flex-direction:column;height:100%;overflow:hidden;">
+        <div class="videos-head">
+          <div>
+            <div class="panel-label">Music Videos</div>
+            <h2 class="panel-title">Watch</h2>
+          </div>
+          <p style="font-size:12px;color:var(--muted);margin-left:auto;align-self:flex-end;">Click any video to play</p>
+        </div>
+
+        <div class="vids-grid-wrap">
+          <div class="vids-grid">
+
+            <div class="v-card" onclick="openVid('4NRXx6U8ABQ')">
+  <div class="v-thumb">
+    <img src="https://img.youtube.com/vi/4NRXx6U8ABQ/maxresdefault.jpg" alt="Blinding Lights">
+    <div class="v-overlay"><div class="v-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div></div>
+  </div>
+  <div class="v-info">
+    <div class="v-type">Official MV</div>
+    <div class="v-title">Blinding Lights</div>
+    <div class="v-meta">After Hours · 2020</div>
+  </div>
+</div>
+
+            <div class="v-card" onclick="openVid('34Na4j8AVgA')">
+  <div class="v-thumb">
+    <img src="https://img.youtube.com/vi/34Na4j8AVgA/maxresdefault.jpg" 
+         alt="The Weeknd" 
+         onerror="this.src='https://picsum.photos/seed/vi/640/360'">
+    
+    <div class="v-overlay">
+      <div class="v-btn">
+        <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+      </div>
+    </div>
+  </div>
+  <div class="v-info">
+    <div class="v-type">Official MV</div>
+    <div class="v-title">Starboy</div>
+    <div class="v-meta">The Weeknd · 9 Years Ago</div>
+  </div>
+</div>
+
+            <div class="v-card" onclick="openVid('XXYlFuWEuKI')">
+              <div class="v-thumb">
+                <img src="https://img.youtube.com/vi/XXYlFuWEuKI/maxresdefault.jpg" alt="Save Your Tears" onerror="this.src='https://picsum.photos/seed/XXYlFuWEuKI/640/360'">
+                <div class="v-overlay"><div class="v-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div></div>
+              </div>
+              <div class="v-info">
+                <div class="v-type">Official MV</div>
+                <div class="v-title">Save Your Tears</div>
+                <div class="v-meta">The Weeknd · 2021</div>
+              </div>
+            </div>
+
+            <div class="v-card" onclick="openVid('tgIqecROs5M')">
+              <div class="v-thumb">
+                <img src="https://img.youtube.com/vi/tgIqecROs5M/maxresdefault.jpg" alt="The Hills" onerror="this.src='https://picsum.photos/seed/tgIqecROs5M/640/360'">
+                <div class="v-overlay"><div class="v-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div></div>
+              </div>
+              <div class="v-info">
+                <div class="v-type">Official MV</div>
+                <div class="v-title">The Hills</div>
+                <div class="v-meta">The Weeknd · 2015</div>
+              </div>
+            </div>
+
+            <div class="v-card" onclick="openVid('KEI4qSrkPAs')">
+              <div class="v-thumb">
+                <img src="https://img.youtube.com/vi/KEI4qSrkPAs/maxresdefault.jpg" alt="Can't Feel My Face" onerror="this.src='https://youtu.be/34Na4j8AVgA?si=rhi4gGigRgRNx-23'">
+                <div class="v-overlay"><div class="v-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div></div>
+              </div>
+              <div class="v-info">
+                <div class="v-type">Official MV</div>
+                <div class="v-title">Can't Feel My Face</div>
+                <div class="v-meta">The Weeknd · 2015</div>
+              </div>
+            </div>
+
+            <div class="v-card" onclick="openVid('u7mXq8T3R_A')">
+              <div class="v-thumb">
+                <img src="https://img.youtube.com/vi/u7mXq8T3R_A/maxresdefault.jpg" alt="Die For You" onerror="this.src='https://picsum.photos/seed/u7mXq8T3R_A/640/360'">
+                <div class="v-overlay"><div class="v-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div></div>
+              </div>
+              <div class="v-info">
+                <div class="v-type">Official MV</div>
+                <div class="v-title">Die For You</div>
+                <div class="v-meta">The Weeknd · 2016</div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <div class="v-modal-bg" id="vidModal">
+        <div class="v-modal-box">
+          <iframe id="vidFrame" src="" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+        </div>
+        <button class="v-close" onclick="closeVid()">✕ Close</button>
+      </div>
+
+    </div>
+
+    <div class="panel" id="about">
+      <div class="about-vis">
+        <img src="../Artist.html/images/about.jfif" alt="The Weeknd">
+        <div class="about-vis-overlay"></div>
+        <div class="about-vis-cap">Abel Makkonen Tesfaye · b. Feb 16, 1990 · Toronto</div>
+      </div>
+      <div class="about-content">
+        <div class="about-big">01</div>
+        <div class="about-ch">The Artist</div>
+        <h2 class="about-h">Born from<br>the Darkness</h2>
+        <p class="about-p">Abel Makkonen Tesfaye grew up in Toronto, Ontario to Ethiopian immigrant parents. At 17 he dropped out of high school and began uploading tracks anonymously to YouTube, crediting them only to "The Weeknd."</p>
+        <div class="about-pull">"I wanted to be mysterious. I wanted people to focus on the music, not the face."</div>
+        <p class="about-p">His mixtapes — House of Balloons, Thursday, Echoes of Silence — later compiled as Trilogy — redefined R&B. After Hours made him a global icon. Blinding Lights spent a record 57 weeks in the Billboard Hot 100 top 10, the longest run in chart history.</p>
+        <div class="stats">
+          <div><div class="st-n">8</div><div class="st-l">Projects</div></div>
+          <div><div class="st-n">4×</div><div class="st-l">Grammy</div></div>
+          <div><div class="st-n">150M+</div><div class="st-l">Listeners</div></div>
+          <div><div class="st-n">∞</div><div class="st-l">XO</div></div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="bbar">
+  <span class="bbar-left">© 2026 unofficialfansiteajchan · Not affiliated with The Weeknd or XO Records</span>
+  <div class="bbar-links">
+    <a href="https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ" target="_blank">Spotify</a>
+    <a href="https://www.youtube.com/@TheWeeknd" target="_blank">YouTube</a>
+    <a href="https://xotheweeknd.com" target="_blank">Official ↗</a>
+  </div>
+</div>
+
+<script src="../Artist.html/Artist.js"></script>
+</body>
+</html>

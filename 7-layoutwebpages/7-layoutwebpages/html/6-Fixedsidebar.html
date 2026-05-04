@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layout 6 — Fixed Sidebar Navigation</title>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/6-Fixedsidebar.css">
+</head>
+<body>
+    <div class="layout-badge">Fixed Sidebar</div>
+
+    <aside class="sidebar">
+        <div class="sidebar-logo">
+            <div class="brand">// SIDEBAR</div>
+            <div class="sub">Layout 6</div>
+        </div>
+
+        <div class="sidebar-section-label">Main</div>
+        <ul class="sidebar-nav">
+            <li><a href="#" class="active" data-page="dashboard"><span class="icon">◈</span> Dashboard <span class="badge">3</span></a></li>
+            <li><a href="#" data-page="analytics"><span class="icon">◉</span> Analytics</a></li>
+            <li><a href="#" data-page="content"><span class="icon">◎</span> Content</a></li>
+            <li><a href="#" data-page="contact"><span class="icon">○</span> Contact</a></li>
+        </ul>
+
+        <div class="sidebar-section-label">Manage</div>
+        <ul class="sidebar-nav">
+            <li><a href="#" data-page="users"><span class="icon">▣</span> Users</a></li>
+            <li><a href="#" data-page="settings"><span class="icon">▤</span> Settings</a></li>
+            <li><a href="#" data-page="integrations"><span class="icon">▥</span> Integrations</a></li>
+            <li><a href="#" data-page="billing"><span class="icon">▦</span> Billing</a></li>
+        </ul>
+
+        <div class="sidebar-section-label">Docs</div>
+        <ul class="sidebar-nav">
+            <li><a href="#" data-page="apidocs"><span class="icon">◷</span> API Docs</a></li>
+            <li><a href="#" data-page="helpcenter"><span class="icon">◶</span> Help Center</a></li>
+        </ul>
+
+        <div class="sidebar-footer">
+            <div class="user">
+                <div class="avatar">JC</div>
+                <div class="user-info">
+                    <div class="name">J. Chan</div>
+                    <div class="role">Administrator</div>
+                </div>
+            </div>
+        </div>
+    </aside>
+
+    <main class="main">
+        <div class="page active" id="page-dashboard">
+            <div class="topbar">
+                <h1>Dashboard</h1>
+                <div class="actions">
+                    <button class="btn-sm btn-ghost">Export</button>
+                    <button class="btn-sm btn-primary">+ New Page</button>
+                </div>
+            </div>
+            <div class="note-bar">
+                <strong>Fixed Sidebar Navigation Layout:</strong> The sidebar stays in place as you scroll through the main content. Click each nav item to switch pages — perfect for dashboards, admin panels, and documentation sites.
+            </div>
+            <div class="stats">
+                <div class="stat-card">
+                    <div class="s-label">Page Views</div>
+                    <div class="s-num">48,291</div>
+                    <div class="s-change">↑ 12% this week</div>
+                </div>
+                <div class="stat-card">
+                    <div class="s-label">Visitors</div>
+                    <div class="s-num">8,047</div>
+                    <div class="s-change">↑ 5% this week</div>
+                </div>
+                <div class="stat-card">
+                    <div class="s-label">Bounce Rate</div>
+                    <div class="s-num">34.2%</div>
+                    <div class="s-change">↓ 2% improved</div>
+                </div>
+                <div class="stat-card">
+                    <div class="s-label">Avg. Session</div>
+                    <div class="s-num">3:42</div>
+                    <div class="s-change">↑ 18s longer</div>
+                </div>
+            </div>
+            <div class="content-grid">
+                <div class="panel">
+                    <div class="panel-header">
+                        <h3>Recent Pages</h3>
+                        <span class="more">View all →</span>
+                    </div>
+                    <div class="table-row table-head">
+                        <span>Title</span><span>Author</span><span>Updated</span><span>Status</span>
+                    </div>
+                    <div class="table-row"><span>Home Page</span><span>J. Chan</span><span>Today</span><span class="status live">Live</span></div>
+                    <div class="table-row"><span>About Us</span><span>J. Chan</span><span>Yesterday</span><span class="status live">Live</span></div>
+                    <div class="table-row"><span>Services</span><span>J. Chan</span><span>Apr 20</span><span class="status draft">Draft</span></div>
+                    <div class="table-row"><span>Contact</span><span>J. Chan</span><span>Apr 18</span><span class="status live">Live</span></div>
+                    <div class="table-row"><span>Blog Post #3</span><span>J. Chan</span><span>Apr 15</span><span class="status draft">Draft</span></div>
+                </div>
+                <div class="panel">
+                    <div class="panel-header">
+                        <h3>Activity</h3>
+                        <span class="more">See more</span>
+                    </div>
+                    <div class="activity-item"><div class="a-dot"></div><div><div class="a-text">Home Page was published successfully.</div><div class="a-time">2 min ago</div></div></div>
+                    <div class="activity-item"><div class="a-dot blue"></div><div><div class="a-text">New user M. Santos joined the team.</div><div class="a-time">1 hr ago</div></div></div>
+                    <div class="activity-item"><div class="a-dot"></div><div><div class="a-text">Services page moved to Draft.</div><div class="a-time">3 hrs ago</div></div></div>
+                    <div class="activity-item"><div class="a-dot blue"></div><div><div class="a-text">Analytics report generated for April.</div><div class="a-time">Yesterday</div></div></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="page" id="page-analytics">
+            <div class="topbar">
+                <h1>Analytics</h1>
+                <div class="actions">
+                    <button class="btn-sm btn-ghost">Apr 2026</button>
+                    <button class="btn-sm btn-primary">Export Report</button>
+                </div>
+            </div>
+            <div class="stats">
+                <div class="stat-card">
+                    <div class="s-label">Total Views</div>
+                    <div class="s-num">192,840</div>
+                    <div class="s-change">↑ 8.4% vs last month</div>
+                </div>
+                <div class="stat-card">
+                    <div class="s-label">Unique Users</div>
+                    <div class="s-num">31,204</div>
+                    <div class="s-change">↑ 3.1% vs last month</div>
+                </div>
+                <div class="stat-card">
+                    <div class="s-label">Conversions</div>
+                    <div class="s-num">2.8%</div>
+                    <div class="s-change">↑ 0.4% this month</div>
+                </div>
+                <div class="stat-card">
+                    <div class="s-label">Revenue</div>
+                    <div class="s-num">₱84,500</div>
+                    <div class="s-change">↑ 11% this month</div>
+                </div>
+            </div>
+            <div class="content-grid">
+                <div class="panel">
+                    <div class="panel-header">
+                        <h3>Traffic by Page</h3>
+                        <span class="more">Full report →</span>
+                    </div>
+                    <div class="chart-bar-row"><div class="chart-bar-label">Home</div><div class="chart-bar-wrap"><div class="chart-bar" style="width:92%"></div></div><div class="chart-bar-val">22,104</div></div>
+                    <div class="chart-bar-row"><div class="chart-bar-label">Services</div><div class="chart-bar-wrap"><div class="chart-bar blue" style="width:61%"></div></div><div class="chart-bar-val">14,730</div></div>
+                    <div class="chart-bar-row"><div class="chart-bar-label">About</div><div class="chart-bar-wrap"><div class="chart-bar" style="width:44%"></div></div><div class="chart-bar-val">10,620</div></div>
+                    <div class="chart-bar-row"><div class="chart-bar-label">Blog</div><div class="chart-bar-wrap"><div class="chart-bar blue" style="width:33%"></div></div><div class="chart-bar-val">7,950</div></div>
+                    <div class="chart-bar-row"><div class="chart-bar-label">Contact</div><div class="chart-bar-wrap"><div class="chart-bar" style="width:18%"></div></div><div class="chart-bar-val">4,340</div></div>
+                    <div class="chart-bar-row"><div class="chart-bar-label">Pricing</div><div class="chart-bar-wrap"><div class="chart-bar blue" style="width:11%"></div></div><div class="chart-bar-val">2,600</div></div>
+                </div>
+                <div class="panel">
+                    <div class="panel-header"><h3>Top Sources</h3><span class="more">See all</span></div>
+                    <div class="activity-item"><div class="a-dot"></div><div><div class="a-text">Organic Search — 48%</div><div class="a-time">15,218 visitors</div></div></div>
+                    <div class="activity-item"><div class="a-dot blue"></div><div><div class="a-text">Direct — 24%</div><div class="a-time">7,608 visitors</div></div></div>
+                    <div class="activity-item"><div class="a-dot"></div><div><div class="a-text">Social Media — 18%</div><div class="a-time">5,706 visitors</div></div></div>
+                    <div class="activity-item"><div class="a-dot blue"></div><div><div class="a-text">Referral Links — 10%</div><div class="a-time">3,170 visitors</div></div></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="page" id="page-content">
+            <div class="topbar">
+                <h1>Content</h1>
+                <div class="actions">
+                    <button class="btn-sm btn-ghost">Filter</button>
+                    <button class="btn-sm btn-primary">+ New Post</button>
+                </div>
+            </div>
+            <div class="panel-full">
+                <div class="panel-header">
+                    <h3>All Pages & Posts</h3>
+                    <span class="more">10 items</span>
+                </div>
+                <div class="table-row table-head">
+                    <span>Title</span><span>Author</span><span>Updated</span><span>Status</span>
+                </div>
+                <div class="table-row"><span>Home Page</span><span>J. Chan</span><span>Apr 26</span><span class="status live">Live</span></div>
+                <div class="table-row"><span>About Us</span><span>J. Chan</span><span>Apr 25</span><span class="status live">Live</span></div>
+                <div class="table-row"><span>Services</span><span>M. Santos</span><span>Apr 20</span><span class="status draft">Draft</span></div>
+                <div class="table-row"><span>Contact</span><span>J. Chan</span><span>Apr 18</span><span class="status live">Live</span></div>
+                <div class="table-row"><span>Blog Post #3</span><span>M. Santos</span><span>Apr 15</span><span class="status draft">Draft</span></div>
+                <div class="table-row"><span>Pricing Page</span><span>J. Chan</span><span>Apr 12</span><span class="status live">Live</span></div>
+                <div class="table-row"><span>Blog Post #2</span><span>J. Chan</span><span>Apr 8</span><span class="status live">Live</span></div>
+                <div class="table-row"><span>Blog Post #1</span><span>M. Santos</span><span>Apr 1</span><span class="status live">Live</span></div>
+                <div class="table-row"><span>Team Page</span><span>J. Chan</span><span>Mar 28</span><span class="status draft">Draft</span></div>
+                <div class="table-row"><span>FAQ Page</span><span>M. Santos</span><span>Mar 20</span><span class="status live">Live</span></div>
+            </div>
+        </div>
+
+        <div class="page" id="page-contact">
+            <div class="topbar">
+                <h1>Contact</h1>
+                <div class="actions">
+                    <button class="btn-sm btn-ghost">Clear</button>
+                    <button class="btn-sm btn-primary">Send Message</button>
+                </div>
+            </div>
+            <div class="contact-grid">
+                <div class="panel">
+                    <div class="panel-header"><h3>Send a Message</h3></div>
+                    <div class="form-group">
+                        <label>Full Name</label>
+                        <input type="text" placeholder="J. Chan">
+                    </div>
+                    <div class="form-group">
+                        <label>Email Address</label>
+                        <input type="email" placeholder="jchan19@fatima.edu.ph">
+                    </div>
+                    <div class="form-group">
+                        <label>Subject</label>
+                        <input type="text" placeholder="What is this about?">
+                    </div>
+                    <div class="form-group">
+                        <label>Message</label>
+                        <textarea placeholder="Type your message here..."></textarea>
+                    </div>
+                    <button class="btn-sm btn-primary" style="width:100%; padding:.7rem;">Send Message</button>
+                </div>
+                <div class="panel">
+                    <div class="panel-header"><h3>Contact Details</h3></div>
+                    <div class="activity-item"><div class="a-dot"></div><div><div class="a-text">📧 acchan2026@fatima.edu.ph</div><div class="a-time">Primary email</div></div></div>
+                    <div class="activity-item"><div class="a-dot blue"></div><div><div class="a-text">📞 +63618013932</div><div class="a-time">Mon–Fri, 9am–6pm</div></div></div>
+                    <div class="activity-item"><div class="a-dot"></div><div><div class="a-text">📍 Caloocan, Malaria, PH</div><div class="a-time">Head office</div></div></div>
+                    <div class="activity-item"><div class="a-dot blue"></div><div><div class="a-text">🌐 @ajnahcc</div><div class="a-time">Official website</div></div></div>
+                    <br>
+                    <div class="note-bar" style="margin:0;">
+                        <strong>Response Time:</strong> We typically reply within 1–2 business days.
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="page" id="page-users">
+            <div class="topbar">
+                <h1>Users</h1>
+                <div class="actions">
+                    <button class="btn-sm btn-ghost">Export</button>
+                    <button class="btn-sm btn-primary">+ Invite User</button>
+                </div>
+            </div>
+            <div class="panel-full">
+                <div class="panel-header"><h3>Team Members</h3><span class="more">6 members</span></div>
+                <div class="user-row table-head" style="grid-template-columns: 2.5rem 1fr 1fr 1fr auto;">
+                    <span></span><span>Name</span><span>Email</span><span>Role</span><span>Status</span>
+                </div>
+                <div class="user-row">
+                    <div class="u-avatar" style="background: linear-gradient(135deg,#00d4aa,#0066ff)">JC</div>
+                    <div><div class="u-name">J. Chan</div></div>
+                    <div>jchan20@fatima.edu.ph</div>
+                    <div>Administrator</div>
+                    <span class="status live">Active</span>
+                </div>
+                <div class="user-row">
+                    <div class="u-avatar" style="background: linear-gradient(135deg,#0066ff,#7c3aed)">MS</div>
+                    <div><div class="u-name">M. Santos</div></div>
+                    <div>loydvsreylex@fatima.edu.ph</div>
+                    <div>Editor</div>
+                    <span class="status live">Active</span>
+                </div>
+                <div class="user-row">
+                    <div class="u-avatar" style="background: linear-gradient(135deg,#f59e0b,#ef4444)">AL</div>
+                    <div><div class="u-name">A. Lim</div></div>
+                    <div>atan@fatima.edu.ph</div>
+                    <div>Viewer</div>
+                    <span class="status draft">Inactive</span>
+                </div>
+                <div class="user-row">
+                    <div class="u-avatar" style="background: linear-gradient(135deg,#10b981,#06b6d4)">RR</div>
+                    <div><div class="u-name">R. Reyes</div></div>
+                    <div>mrlongbomb@fatima.edu.ph</div>
+                    <div>Editor</div>
+                    <span class="status live">Active</span>
+                </div>
+                <div class="user-row">
+                    <div class="u-avatar" style="background: linear-gradient(135deg,#8b5cf6,#ec4899)">KD</div>
+                    <div><div class="u-name">K. Dela Cruz</div></div>
+                    <div>hevabi@fatima.edu.ph</div>
+                    <div>Viewer</div>
+                    <span class="status active">Pending</span>
+                </div>
+                <div class="user-row">
+                    <div class="u-avatar" style="background: linear-gradient(135deg,#f97316,#facc15)">BG</div>
+                    <div><div class="u-name">B. Garcia</div></div>
+                    <div>bgarcia@fatima.edu.ph</div>
+                    <div>Viewer</div>
+                    <span class="status live">Active</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="page" id="page-settings">
+            <div class="topbar">
+                <h1>Settings</h1>
+                <div class="actions">
+                    <button class="btn-sm btn-ghost">Reset</button>
+                    <button class="btn-sm btn-primary">Save Changes</button>
+                </div>
+            </div>
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;">
+                <div class="panel">
+                    <div class="settings-group">
+                        <h3>General</h3>
+                        <div class="setting-row">
+                            <div><div class="s-title">Site Name</div><div class="s-desc">Your public-facing site name</div></div>
+                            <input type="text" value="My Dashboard" style="width:150px; padding:.4rem .7rem; border:1px solid var(--border); font-size:.82rem; border-radius:2px;">
+                        </div>
+                        <div class="setting-row">
+                            <div><div class="s-title">Language</div><div class="s-desc">Interface display language</div></div>
+                            <select style="width:130px; padding:.4rem .7rem; border:1px solid var(--border); font-size:.82rem; border-radius:2px; background:#fff;">
+                                <option>English</option>
+                                <option>Filipino</option>
+                                <option>Japanese</option>
+                            </select>
+                        </div>
+                        <div class="setting-row">
+                            <div><div class="s-title">Timezone</div><div class="s-desc">Used for scheduling</div></div>
+                            <select style="width:130px; padding:.4rem .7rem; border:1px solid var(--border); font-size:.82rem; border-radius:2px; background:#fff;">
+                                <option>Asia/Manila</option>
+                                <option>UTC</option>
+                                <option>US/Pacific</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+                <div class="panel">
+                    <div class="settings-group">
+                        <h3>Notifications</h3>
+                        <div class="setting-row">
+                            <div><div class="s-title">Email Alerts</div><div class="s-desc">Receive email for key events</div></div>
+                            <div class="toggle on" onclick="this.classList.toggle('on')"></div>
+                        </div>
+                        <div class="setting-row">
+                            <div><div class="s-title">Weekly Reports</div><div class="s-desc">Summary every Monday</div></div>
+                            <div class="toggle on" onclick="this.classList.toggle('on')"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        © 2026 acchanstudentfatima &nbsp;|&nbsp; <span>SidebarApp.dev</span> — Built with purpose.
+    </footer>
+
+    <script src="../javascript/6-sidebar.js"></script>
+</body>
+</html>
